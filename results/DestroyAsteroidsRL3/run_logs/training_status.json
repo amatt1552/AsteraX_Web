@@ -1,0 +1,65 @@
+{
+    "DestroyAsteroids": {
+        "checkpoints": [
+            {
+                "steps": 1599992,
+                "file_path": "results\\DestroyAsteroidsRL3\\DestroyAsteroids\\DestroyAsteroids-1599992.onnx",
+                "reward": 13.214529790175266,
+                "creation_time": 1726523226.2673461,
+                "auxillary_file_paths": [
+                    "results\\DestroyAsteroidsRL3\\DestroyAsteroids\\DestroyAsteroids-1599992.pt"
+                ]
+            },
+            {
+                "steps": 1699977,
+                "file_path": "results\\DestroyAsteroidsRL3\\DestroyAsteroids\\DestroyAsteroids-1699977.onnx",
+                "reward": 17.246296055339002,
+                "creation_time": 1726524240.5481458,
+                "auxillary_file_paths": [
+                    "results\\DestroyAsteroidsRL3\\DestroyAsteroids\\DestroyAsteroids-1699977.pt"
+                ]
+            },
+            {
+                "steps": 1799974,
+                "file_path": "results\\DestroyAsteroidsRL3\\DestroyAsteroids\\DestroyAsteroids-1799974.onnx",
+                "reward": 15.165714158330644,
+                "creation_time": 1726525263.1080332,
+                "auxillary_file_paths": [
+                    "results\\DestroyAsteroidsRL3\\DestroyAsteroids\\DestroyAsteroids-1799974.pt"
+                ]
+            },
+            {
+                "steps": 1899951,
+                "file_path": "results\\DestroyAsteroidsRL3\\DestroyAsteroids\\DestroyAsteroids-1899951.onnx",
+                "reward": 14.416666388511658,
+                "creation_time": 1726526278.60971,
+                "auxillary_file_paths": [
+                    "results\\DestroyAsteroidsRL3\\DestroyAsteroids\\DestroyAsteroids-1899951.pt"
+                ]
+            },
+            {
+                "steps": 1913331,
+                "file_path": "results\\DestroyAsteroidsRL3\\DestroyAsteroids\\DestroyAsteroids-1913331.onnx",
+                "reward": 16.076470410122592,
+                "creation_time": 1726526401.61674,
+                "auxillary_file_paths": [
+                    "results\\DestroyAsteroidsRL3\\DestroyAsteroids\\DestroyAsteroids-1913331.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1913331,
+            "file_path": "results\\DestroyAsteroidsRL3\\DestroyAsteroids.onnx",
+            "reward": 16.076470410122592,
+            "creation_time": 1726526401.61674,
+            "auxillary_file_paths": [
+                "results\\DestroyAsteroidsRL3\\DestroyAsteroids\\DestroyAsteroids-1913331.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.3.0+cpu"
+    }
+}

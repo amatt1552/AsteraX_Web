@@ -1,0 +1,65 @@
+{
+    "DodgeAsteroids": {
+        "checkpoints": [
+            {
+                "steps": 1099959,
+                "file_path": "results\\DodgeAsteroidsRL3\\DodgeAsteroids\\DodgeAsteroids-1099959.onnx",
+                "reward": 9.900000143796206,
+                "creation_time": 1726713587.2795913,
+                "auxillary_file_paths": [
+                    "results\\DodgeAsteroidsRL3\\DodgeAsteroids\\DodgeAsteroids-1099959.pt"
+                ]
+            },
+            {
+                "steps": 1199985,
+                "file_path": "results\\DodgeAsteroidsRL3\\DodgeAsteroids\\DodgeAsteroids-1199985.onnx",
+                "reward": null,
+                "creation_time": 1726714167.6850522,
+                "auxillary_file_paths": [
+                    "results\\DodgeAsteroidsRL3\\DodgeAsteroids\\DodgeAsteroids-1199985.pt"
+                ]
+            },
+            {
+                "steps": 1299974,
+                "file_path": "results\\DodgeAsteroidsRL3\\DodgeAsteroids\\DodgeAsteroids-1299974.onnx",
+                "reward": 5.000000078231096,
+                "creation_time": 1726714741.6871312,
+                "auxillary_file_paths": [
+                    "results\\DodgeAsteroidsRL3\\DodgeAsteroids\\DodgeAsteroids-1299974.pt"
+                ]
+            },
+            {
+                "steps": 1399942,
+                "file_path": "results\\DodgeAsteroidsRL3\\DodgeAsteroids\\DodgeAsteroids-1399942.onnx",
+                "reward": null,
+                "creation_time": 1726715302.374458,
+                "auxillary_file_paths": [
+                    "results\\DodgeAsteroidsRL3\\DodgeAsteroids\\DodgeAsteroids-1399942.pt"
+                ]
+            },
+            {
+                "steps": 1470408,
+                "file_path": "results\\DodgeAsteroidsRL3\\DodgeAsteroids\\DodgeAsteroids-1470408.onnx",
+                "reward": null,
+                "creation_time": 1726715707.0084417,
+                "auxillary_file_paths": [
+                    "results\\DodgeAsteroidsRL3\\DodgeAsteroids\\DodgeAsteroids-1470408.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1470408,
+            "file_path": "results\\DodgeAsteroidsRL3\\DodgeAsteroids.onnx",
+            "reward": null,
+            "creation_time": 1726715707.0084417,
+            "auxillary_file_paths": [
+                "results\\DodgeAsteroidsRL3\\DodgeAsteroids\\DodgeAsteroids-1470408.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.3.0+cpu"
+    }
+}

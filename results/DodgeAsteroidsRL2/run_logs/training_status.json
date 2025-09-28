@@ -1,0 +1,47 @@
+{
+    "DodgeAsteroids": {
+        "checkpoints": [
+            {
+                "steps": 99971,
+                "file_path": "results\\DodgeAsteroidsRL2\\DodgeAsteroids\\DodgeAsteroids-99971.onnx",
+                "reward": 0.4233533221179854,
+                "creation_time": 1726094067.8653104,
+                "auxillary_file_paths": [
+                    "results\\DodgeAsteroidsRL2\\DodgeAsteroids\\DodgeAsteroids-99971.pt"
+                ]
+            },
+            {
+                "steps": 199940,
+                "file_path": "results\\DodgeAsteroidsRL2\\DodgeAsteroids\\DodgeAsteroids-199940.onnx",
+                "reward": 1.8652174887449846,
+                "creation_time": 1726099553.6143994,
+                "auxillary_file_paths": [
+                    "results\\DodgeAsteroidsRL2\\DodgeAsteroids\\DodgeAsteroids-199940.pt"
+                ]
+            },
+            {
+                "steps": 270773,
+                "file_path": "results\\DodgeAsteroidsRL2\\DodgeAsteroids\\DodgeAsteroids-270773.onnx",
+                "reward": 7.000000134110451,
+                "creation_time": 1726101026.6209838,
+                "auxillary_file_paths": [
+                    "results\\DodgeAsteroidsRL2\\DodgeAsteroids\\DodgeAsteroids-270773.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 270773,
+            "file_path": "results\\DodgeAsteroidsRL2\\DodgeAsteroids.onnx",
+            "reward": 7.000000134110451,
+            "creation_time": 1726101026.6209838,
+            "auxillary_file_paths": [
+                "results\\DodgeAsteroidsRL2\\DodgeAsteroids\\DodgeAsteroids-270773.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.3.0+cpu"
+    }
+}

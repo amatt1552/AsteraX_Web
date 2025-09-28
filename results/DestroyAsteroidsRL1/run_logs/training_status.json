@@ -1,0 +1,38 @@
+{
+    "DestroyAsteroids": {
+        "checkpoints": [
+            {
+                "steps": 99937,
+                "file_path": "results\\DestroyAsteroidsRL1\\DestroyAsteroids\\DestroyAsteroids-99937.onnx",
+                "reward": 20.114285090139933,
+                "creation_time": 1726363773.386346,
+                "auxillary_file_paths": [
+                    "results\\DestroyAsteroidsRL1\\DestroyAsteroids\\DestroyAsteroids-99937.pt"
+                ]
+            },
+            {
+                "steps": 133422,
+                "file_path": "results\\DestroyAsteroidsRL1\\DestroyAsteroids\\DestroyAsteroids-133422.onnx",
+                "reward": 26.004347305582918,
+                "creation_time": 1726367094.621742,
+                "auxillary_file_paths": [
+                    "results\\DestroyAsteroidsRL1\\DestroyAsteroids\\DestroyAsteroids-133422.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 133422,
+            "file_path": "results\\DestroyAsteroidsRL1\\DestroyAsteroids.onnx",
+            "reward": 26.004347305582918,
+            "creation_time": 1726367094.621742,
+            "auxillary_file_paths": [
+                "results\\DestroyAsteroidsRL1\\DestroyAsteroids\\DestroyAsteroids-133422.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.3.0+cpu"
+    }
+}
